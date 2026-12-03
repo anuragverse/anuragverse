@@ -10,12 +10,6 @@
 - A Tech. Enthusiast struggling in the world of 0's and 1's.
 
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=anuragverse&theme=github_dark&hide_border=true&cache_seconds=86400" alt="anuragverse's GitHub Streak" width="49%" />
-</p>
-
-
 ## 🛠️ Languages & Tools
 
 | | |
