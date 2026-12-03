@@ -5,8 +5,6 @@
     <img src="https://komarev.com/ghpvc/?username=anuragverse&label=Profile%20views&color=00FFFF&style=flat-square" alt="anuragverse's profile views" />
   </a>
 </p>
-
-## 📌 About Me
 - I write something for machines and they understand!
 
 
